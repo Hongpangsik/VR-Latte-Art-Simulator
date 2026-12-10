@@ -1,2 +1,2 @@
 # VR-Latte-Art-Simulator
-Hand Tracking 기반 VR 라떼아트 시뮬레이터 - 졸업 프로젝트
+건국대학교 컴퓨터공학부 졸업프로젝트 결과물 4조
